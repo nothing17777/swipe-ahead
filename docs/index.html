@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+<title>swipe-ahead: which video should load next?</title>
+<meta name="description" content="Two phones on the same connection. One downloads by a fixed recipe, the other works out what you are likely to watch next. Swipe and see which one makes you wait.">
+<meta property="og:title" content="Which video should load next?">
+<meta property="og:description" content="Two phones, one connection, one swipe. See which way of loading a video feed makes you wait.">
+<meta property="og:image" content="https://nothing17777.github.io/swipe-ahead/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="feed.css">
+</head>
+<body>
+<header><a class="brand" href="./">swipe-ahead</a><nav aria-label="Sections"><a href="#try" aria-current="page">Try it</a><a href="#results">Results</a></nav><a class="code" href="https://github.com/nothing17777/swipe-ahead" target="_blank" rel="noopener">Code</a></header>
+<main>
+<section class="demo" id="try">
+  <div class="intro"><h1>Which video should load next?</h1><p>A video feed has to download videos before you swipe to them. Guess wrong and you wait, or the data is thrown away. Both phones have the same connection, and your swipe moves both.</p></div>
+  <div class="bench">
+    <div class="phones">
+      <section class="phone" id="left"><h2><label for="rival">Policy</label> <select id="rival"></select></h2><div class="screen"><canvas width="270" height="480"></canvas><p class="busy" hidden>Loading</p><p class="end" hidden>Video over. Swipe.</p></div><ol class="feed"></ol></section>
+      <section class="phone" id="right"><h2>Swipe-aware</h2><div class="screen"><canvas width="270" height="480"></canvas><p class="busy" hidden>Loading</p><p class="end" hidden>Video over. Swipe.</p></div><ol class="feed"></ol></section>
+      <p class="key"><span class="played">Watched</span><span class="ready">Downloaded</span><span class="lost">Thrown away</span><span class="none">Not downloaded</span></p>
+    </div>
+    <aside>
+      <div class="row"><button class="main" id="swipe">Next video</button><button id="auto" aria-pressed="false">Swipe for me</button></div>
+      <div class="switch three" id="network" role="group" aria-label="Connection"></div>
+      <table id="score"><caption>This session</caption><thead><tr><td></td><th scope="col" id="left-name">Fixed</th><th scope="col">Swipe-aware</th></tr></thead><tbody>
+        <tr><th scope="row">Started instantly</th><td data-side="left" data-key="instant"></td><td data-side="right" data-key="instant"></td></tr>
+        <tr><th scope="row">Time spent waiting</th><td data-side="left" data-key="waiting"></td><td data-side="right" data-key="waiting"></td></tr>
+        <tr><th scope="row">Data used</th><td data-side="left" data-key="megabytes"></td><td data-side="right" data-key="megabytes"></td></tr>
+        <tr><th scope="row">Data thrown away</th><td data-side="left" data-key="wasted"></td><td data-side="right" data-key="wasted"></td></tr>
+      </tbody></table>
+      <p id="speed" class="note"></p>
+      <p id="policy-note" class="note"></p>
+      <button id="restart">New session</button>
+      <p class="note">You can also drag a phone up, scroll over it, or press the down arrow. A blurry picture means a lower video quality was downloaded.</p>
+    </aside>
+  </div>
+</section>
+<section class="demo" id="results">
+  <div class="intro"><h1>Results</h1><p>Each policy played the same 200 sessions of 40 videos on each connection. None of them were used to choose its settings.</p></div>
+  <div class="switch three" id="result-network" role="group" aria-label="Connection for the results"></div>
+  <div class="scroll"><table id="table"><thead><tr><td></td><th scope="col">Started instantly</th><th scope="col">Frozen, seconds per minute</th><th scope="col">Data thrown away</th></tr></thead><tbody></tbody></table></div>
+  <p id="reading"></p>
+  <p class="more">The videos, viewers and connections are simulated. How long people watch follows made-up curves, not data from a real app, and the swipe-aware player is told each video's curve. The last row removes that help. <a href="https://github.com/nothing17777/swipe-ahead#readme" target="_blank" rel="noopener">How it works</a></p>
+</section>
+</main>
+<script type="module" src="feed.js"></script>
+</body>
+</html>

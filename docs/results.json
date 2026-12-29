@@ -1,0 +1,434 @@
+{
+ "sessions": 200,
+ "networks": {
+  "wifi": {
+   "name": "Home Wi-Fi",
+   "policies": {
+    "current": {
+     "name": "Current video only",
+     "instant": 0.028,
+     "wait": 0.246,
+     "frozen": 0,
+     "wasted": 0.3491,
+     "megabytes": 207,
+     "quality": 2785,
+     "versusDeep": {
+      "instant": [
+       -0.9396,
+       -0.9269
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       0.0377,
+       0.0467
+      ]
+     }
+    },
+    "whole": {
+     "name": "Whole videos in order",
+     "instant": 0.8669,
+     "wait": 0.035,
+     "frozen": 0,
+     "wasted": 0.5665,
+     "megabytes": 311,
+     "quality": 2786,
+     "versusDeep": {
+      "instant": [
+       -0.1032,
+       -0.0855
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       0.2548,
+       0.2643
+      ]
+     }
+    },
+    "light": {
+     "name": "Fixed, light",
+     "instant": 0.9776,
+     "wait": 0.007,
+     "frozen": 0,
+     "wasted": 0.2011,
+     "megabytes": 168,
+     "quality": 2787,
+     "versusDeep": {
+      "instant": [
+       0.0117,
+       0.0211
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       -0.1078,
+       -0.1038
+      ]
+     }
+    },
+    "deep": {
+     "name": "Fixed, deep",
+     "instant": 0.9612,
+     "wait": 0.011,
+     "frozen": 0,
+     "wasted": 0.3069,
+     "megabytes": 193,
+     "quality": 2787,
+     "versusDeep": {
+      "instant": [
+       0,
+       0
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       0,
+       0
+      ]
+     }
+    },
+    "aware": {
+     "name": "Swipe-aware",
+     "instant": 0.9982,
+     "wait": 0.002,
+     "frozen": 0,
+     "wasted": 0.1721,
+     "megabytes": 162,
+     "quality": 2787,
+     "versusDeep": {
+      "instant": [
+       0.0311,
+       0.0429
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       -0.1376,
+       -0.1321
+      ]
+     }
+    },
+    "blind": {
+     "name": "Swipe-aware, average curve",
+     "instant": 0.9964,
+     "wait": 0.002,
+     "frozen": 0,
+     "wasted": 0.1732,
+     "megabytes": 162,
+     "quality": 2787,
+     "versusDeep": {
+      "instant": [
+       0.0293,
+       0.041
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       -0.1365,
+       -0.131
+      ]
+     }
+    }
+   }
+  },
+  "mobile": {
+   "name": "Mobile data",
+   "policies": {
+    "current": {
+     "name": "Current video only",
+     "instant": 0.0092,
+     "wait": 0.391,
+     "frozen": 0.07,
+     "wasted": 0.2497,
+     "megabytes": 121,
+     "quality": 1879,
+     "versusDeep": {
+      "instant": [
+       -0.854,
+       -0.833
+      ],
+      "frozen": [
+       -0.0387,
+       0.0221
+      ],
+      "wasted": [
+       -0.0021,
+       0.0061
+      ]
+     }
+    },
+    "whole": {
+     "name": "Whole videos in order",
+     "instant": 0.5211,
+     "wait": 0.182,
+     "frozen": 0.05,
+     "wasted": 0.4262,
+     "megabytes": 173,
+     "quality": 2059,
+     "versusDeep": {
+      "instant": [
+       -0.3444,
+       -0.3189
+      ],
+      "frozen": [
+       -0.0566,
+       -0.0013
+      ],
+      "wasted": [
+       0.1743,
+       0.1828
+      ]
+     }
+    },
+    "light": {
+     "name": "Fixed, light",
+     "instant": 0.8889,
+     "wait": 0.038,
+     "frozen": 0.23,
+     "wasted": 0.1683,
+     "megabytes": 108,
+     "quality": 1875,
+     "versusDeep": {
+      "instant": [
+       0.0289,
+       0.0433
+      ],
+      "frozen": [
+       0.1204,
+       0.1791
+      ],
+      "wasted": [
+       -0.0817,
+       -0.0771
+      ]
+     }
+    },
+    "deep": {
+     "name": "Fixed, deep",
+     "instant": 0.8528,
+     "wait": 0.052,
+     "frozen": 0.08,
+     "wasted": 0.2477,
+     "megabytes": 133,
+     "quality": 2070,
+     "versusDeep": {
+      "instant": [
+       0,
+       0
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       0,
+       0
+      ]
+     }
+    },
+    "aware": {
+     "name": "Swipe-aware",
+     "instant": 0.9432,
+     "wait": 0.019,
+     "frozen": 0.13,
+     "wasted": 0.2253,
+     "megabytes": 120,
+     "quality": 1938,
+     "versusDeep": {
+      "instant": [
+       0.0822,
+       0.0988
+      ],
+      "frozen": [
+       0.0135,
+       0.0878
+      ],
+      "wasted": [
+       -0.0257,
+       -0.0191
+      ]
+     }
+    },
+    "blind": {
+     "name": "Swipe-aware, average curve",
+     "instant": 0.9416,
+     "wait": 0.019,
+     "frozen": 0.12,
+     "wasted": 0.2302,
+     "megabytes": 121,
+     "quality": 1934,
+     "versusDeep": {
+      "instant": [
+       0.081,
+       0.0967
+      ],
+      "frozen": [
+       0.0063,
+       0.0743
+      ],
+      "wasted": [
+       -0.0208,
+       -0.0141
+      ]
+     }
+    }
+   }
+  },
+  "train": {
+   "name": "On a train",
+   "policies": {
+    "current": {
+     "name": "Current video only",
+     "instant": 0.0003,
+     "wait": 0.783,
+     "frozen": 2.19,
+     "wasted": 0.2313,
+     "megabytes": 62,
+     "quality": 991,
+     "versusDeep": {
+      "instant": [
+       -0.825,
+       -0.8007
+      ],
+      "frozen": [
+       -0.6757,
+       -0.2688
+      ],
+      "wasted": [
+       -0.0039,
+       0.007
+      ]
+     }
+    },
+    "whole": {
+     "name": "Whole videos in order",
+     "instant": 0.4341,
+     "wait": 0.471,
+     "frozen": 1.47,
+     "wasted": 0.366,
+     "megabytes": 85,
+     "quality": 1113,
+     "versusDeep": {
+      "instant": [
+       -0.3906,
+       -0.3674
+      ],
+      "frozen": [
+       -1.3782,
+       -1.001
+      ],
+      "wasted": [
+       0.1305,
+       0.1421
+      ]
+     }
+    },
+    "light": {
+     "name": "Fixed, light",
+     "instant": 0.8655,
+     "wait": 0.099,
+     "frozen": 4.45,
+     "wasted": 0.1595,
+     "megabytes": 52,
+     "quality": 917,
+     "versusDeep": {
+      "instant": [
+       0.0432,
+       0.0616
+      ],
+      "frozen": [
+       1.6032,
+       1.9733
+      ],
+      "wasted": [
+       -0.0743,
+       -0.0662
+      ]
+     }
+    },
+    "deep": {
+     "name": "Fixed, deep",
+     "instant": 0.8131,
+     "wait": 0.142,
+     "frozen": 2.66,
+     "wasted": 0.2297,
+     "megabytes": 68,
+     "quality": 1095,
+     "versusDeep": {
+      "instant": [
+       0,
+       0
+      ],
+      "frozen": [
+       0,
+       0
+      ],
+      "wasted": [
+       0,
+       0
+      ]
+     }
+    },
+    "aware": {
+     "name": "Swipe-aware",
+     "instant": 0.8999,
+     "wait": 0.08,
+     "frozen": 2.57,
+     "wasted": 0.2541,
+     "megabytes": 68,
+     "quality": 1053,
+     "versusDeep": {
+      "instant": [
+       0.0769,
+       0.0966
+      ],
+      "frozen": [
+       -0.2571,
+       0.0766
+      ],
+      "wasted": [
+       0.0201,
+       0.0287
+      ]
+     }
+    },
+    "blind": {
+     "name": "Swipe-aware, average curve",
+     "instant": 0.896,
+     "wait": 0.081,
+     "frozen": 2.65,
+     "wasted": 0.2609,
+     "megabytes": 69,
+     "quality": 1055,
+     "versusDeep": {
+      "instant": [
+       0.0734,
+       0.0923
+      ],
+      "frozen": [
+       -0.1838,
+       0.1717
+      ],
+      "wasted": [
+       0.0266,
+       0.0358
+      ]
+     }
+    }
+   }
+  }
+ }
+}
